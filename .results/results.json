@@ -1,0 +1,124 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_1",
+      "evaluation_result": "INCORRECT",
+      "title": "Page should have a main heading \"Personal Finance Tracker\"",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_2",
+      "evaluation_result": "INCORRECT",
+      "title": "Page should consist of two input fields with placeholders \"Description\" and \"Amount\"",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_3",
+      "evaluation_result": "INCORRECT",
+      "title": "Page should have a button with text \"Add Transaction\"",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_4",
+      "evaluation_result": "INCORRECT",
+      "title": "Page should have an image with alt attribute \"Finance Background\"",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_5",
+      "evaluation_result": "INCORRECT",
+      "title": "Page should have filter buttons for \"All\", \"Above 10,000\", and \"Below 10,000\"",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_6",
+      "evaluation_result": "INCORRECT",
+      "title": "When a non-empty value is provided in the HTML input element with the label text \"Description\", the value inside the input element should be updated",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_7",
+      "evaluation_result": "INCORRECT",
+      "title": "When a non-empty value is provided in the HTML input element with the label text \"Amount\", the value inside the input element should be updated",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_8",
+      "evaluation_result": "INCORRECT",
+      "title": "When non-empty values are provided in the HTML input elements for description and amount, and the Add button is clicked, the values inside the HTML input elements should be updated to their initial values",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_9",
+      "evaluation_result": "INCORRECT",
+      "title": "When non-empty values are provided in the HTML input elements for description and amount, and the Add button is clicked, the page should consist of a transaction item to display the transaction",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_10",
+      "evaluation_result": "INCORRECT",
+      "title": "When \"Add Transaction\" button is clicked, a transaction with a remove button appears",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_11",
+      "evaluation_result": "INCORRECT",
+      "title": "When \"Remove\" button is clicked, the transaction component disappears",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_12",
+      "evaluation_result": "INCORRECT",
+      "title": "When \"Add Transaction\" button is clicked, a new transaction should be rendered in the list",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_13",
+      "evaluation_result": "INCORRECT",
+      "title": "When a new transaction is added, the page should consist of at least one HTML list item and the transactions list should be rendered using a unique key as a prop for each transaction item",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_14",
+      "evaluation_result": "INCORRECT",
+      "title": "When filter button \"Above 10,000\" is clicked, only transactions above 10,000 should be displayed",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    },
+    {
+      "test_case_id": "RJSCPIZLXW_TEST_15",
+      "evaluation_result": "INCORRECT",
+      "title": "When filter button \"Below 10,000\" is clicked, only transactions below 10,000 should be displayed",
+      "errorMessages": [
+        "Cannot read properties of undefined (reading 'filter')"
+      ]
+    }
+  ]
+}
